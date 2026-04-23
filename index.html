@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🧠 Simple Quiz Game</h1>
+
+  <div id="quiz-box">
+
+    <h2 id="question">Question here</h2>
+
+    <div id="options">
+      <button class="btn" onclick="selectAnswer(this)"></button>
+      <button class="btn" onclick="selectAnswer(this)"></button>
+      <button class="btn" onclick="selectAnswer(this)"></button>
+      <button class="btn" onclick="selectAnswer(this)"></button>
+    </div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+
+    <p id="score"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
